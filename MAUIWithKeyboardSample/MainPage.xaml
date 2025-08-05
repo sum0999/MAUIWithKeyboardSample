@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUIWithKeyboardSample.MainPage">
+    <VerticalStackLayout Padding="30,0" Spacing="25">
+        <!-- 1. Button that shows an alert when tapped -->
+        <Button Text="Tap Me!" Clicked="OnButtonClicked" />
+
+        <!-- 2. ContentView using a DataTemplate -->
+        <ContentView>
+            <ContentView.Content>
+                <CollectionView x:Name="GridCollectionView"
+                                ItemsSource="{Binding GridItems}"
+                                SelectionMode="None">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="*,Auto" Padding="10">
+                                <Label Text="{Binding Name}" VerticalOptions="Center">
+                                    <Label.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnGridItemTapped" />
+                                    </Label.GestureRecognizers>
+                                </Label>
+                                <Image Source="{Binding ImageSource}" HeightRequest="40" WidthRequest="40" Grid.Column="1" />
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnGridItemTapped" />
+                                </Grid.GestureRecognizers>
+                            </Grid>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+            </ContentView.Content>
+        </ContentView>
+
+        <!-- 3. Label with tap gesture recognizer -->
+        <Label Text="Tap this label!" HorizontalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnLabelTapped" />
+            </Label.GestureRecognizers>
+        </Label>
+    </VerticalStackLayout>
+</ContentPage>

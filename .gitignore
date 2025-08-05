@@ -1,0 +1,86 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Maui
+*.apk
+*.aab
+*.app
+*.ipa
+*.xcarchive
+*.xcuserstate
+*.xcworkspace
+*.DS_Store
+*.pdb
+*.mdb
+*.opendb
+*.db
+*.tlog
+*.log
+*.vspscc
+*.vssscc
+*.ncb
+*.sdf
+*.cache
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.tmp_proj
+*.pidb
+*.svclog
+*.ide
+*.suo
+*.sdf
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Mac
+*.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Others
+*.swp
+*.swo
+*.orig
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+!**/[Pp]ackages/repositories.config
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotCover
+*.dotCover
+
+# User-specific files
+*.userprefs
+
+# MAUI Hot Reload
+**/.maui-hotreload
